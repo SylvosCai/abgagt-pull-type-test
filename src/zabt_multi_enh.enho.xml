@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <abapGit version="v1.0.0" serializer="LCL_OBJECT_ENHO" serializer_version="v1.0.0">
  <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
   <asx:values>
@@ -10,16 +10,16 @@
     <ORG_OBJ_NAME>ZCL_ABGAGT_PTT</ORG_OBJ_NAME>
     <ORG_MAIN_TYPE>CLAS</ORG_MAIN_TYPE>
     <ORG_MAIN_NAME>ZCL_ABGAGT_PTT</ORG_MAIN_NAME>
-    <PROGRAMNAME>ZCL_ABGAGT_PTT===========CP</PROGRAMNAME>
+    <PROGRAMNAME>ZCL_ABGAGT_PTT================CP</PROGRAMNAME>
    </ORIGINAL_OBJECT>
    <ENHANCEMENTS>
     <ENH_HOOK_IMPL>
-     <PROGRAMNAME>ZCL_ABGAGT_PTT===========CP</PROGRAMNAME>
+     <PROGRAMNAME>ZCL_ABGAGT_PTT================CP</PROGRAMNAME>
      <ENHMODE>D</ENHMODE>
      <FULL_NAME>\TY:ZCL_ABGAGT_PTT\ME:GET_VALUE\SE:BEGIN\EI</FULL_NAME>
     </ENH_HOOK_IMPL>
     <ENH_HOOK_IMPL>
-     <PROGRAMNAME>ZCL_ABGAGT_PTT===========CP</PROGRAMNAME>
+     <PROGRAMNAME>ZCL_ABGAGT_PTT================CP</PROGRAMNAME>
      <ENHMODE>D</ENHMODE>
      <FULL_NAME>\TY:ZCL_ABGAGT_PTT\ME:GET_DETAIL\SE:BEGIN\EI</FULL_NAME>
     </ENH_HOOK_IMPL>
@@ -34,6 +34,36 @@
      <FILE>bcd00be0</FILE>
     </item>
    </FILES>
+   <SOTR>
+    <item>
+     <HEADER>
+      <CONCEPT>C117FDD80FCC1FD18DFE8E8ACB9A0000</CONCEPT>
+      <CREA_LAN>E</CREA_LAN>
+      <TRALA_TYPE>1</TRALA_TYPE>
+      <OBJID_VEC>AAI=</OBJID_VEC>
+     </HEADER>
+     <ENTRIES>
+      <SOTR_TEXT>
+       <CONCEPT>C117FDD80FCC1FD18DFE8E8ACB9A0000</CONCEPT>
+       <LANGU>E</LANGU>
+       <LFD_NUM>0001</LFD_NUM>
+       <FLAG_CNTXT>X</FLAG_CNTXT>
+       <STATUS>R</STATUS>
+       <LENGTH>255</LENGTH>
+       <TEXT>Multi hook test enhancement</TEXT>
+      </SOTR_TEXT>
+     </ENTRIES>
+    </item>
+   </SOTR>
+   <SOTR_USE>
+    <SOTR_USE>
+     <PGMID>R3TR</PGMID>
+     <OBJECT>ENHO</OBJECT>
+     <OBJ_NAME>ZABT_MULTI_ENH</OBJ_NAME>
+     <CONCEPT>C117FDD80FCC1FD18DFE8E8ACB9A0000</CONCEPT>
+     <LFD_NUM>0001</LFD_NUM>
+    </SOTR_USE>
+   </SOTR_USE>
   </asx:values>
  </asx:abap>
 </abapGit>
