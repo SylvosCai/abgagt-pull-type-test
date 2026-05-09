@@ -1,0 +1,8 @@
+INTERFACE ZIF_ABGAGT_PTT_08
+  PUBLIC.
+
+  METHODS get_value_08
+    RETURNING
+      VALUE(rv_value) TYPE string.
+
+ENDINTERFACE.
